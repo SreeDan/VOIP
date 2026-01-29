@@ -1,0 +1,17 @@
+{
+  "name": "voip",
+  "version": "0.1.0",
+  "dependencies": [
+    "fmt",
+    "spdlog",
+    "openssl",
+    "nlohmann-json",
+    "protobuf",
+    "boost-asio",
+    "boost-uuid",
+    "boost-filesystem",
+    "boost-system",
+    "boost-graph",
+    "yaml-cpp"
+  ]
+}
